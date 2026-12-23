@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="./main.js"></script>
+
+  <title>Frontend Mentor | Newsletter sign-up form with success message</title>
+</head>
+
+<body>
+
+  <form id="form" class="form" data-display="show" novalidate>
+    <!-- Sign-up form start -->
+    <img class="form__mobile-img" src="assets/images/illustration-sign-up-mobile.svg" alt="" aria-hidden="true" />
+    <img class="form__tablet-img" src="assets/images/illustration-sign-up-tablet.svg" alt="" aria-hidden="true" />
+    <img class="form__desktop-img" src="assets/images/illustration-sign-up-desktop.svg" alt="" aria-hidden="true" />
+    <div class="form__wrapper">
+
+      <h1 class="form__title">Stay updated!</h1>
+      <p class="form__para">Join 60,000+ product managers receiving monthly updates on:</p>
+
+      <ul class="form__list">
+        <li class="form__list-item">Product discovery and building what matters</li>
+        <li class="form__list-item">Measuring to ensure updates are a success</li>
+        <li class="form__list-item">And much more!</li>
+      </ul>
+      <div class="form__email-items">
+        <label class="form__email-label" for="form__text-input">Email address<span id="form__email-label-error" class="form__email-label-error" aria-live="polite"></span></label>
+        <input type="text" id="form__text-input" class="form__text-input" aria-describedby="form__email-label-error" data-error="false" placeholder="email@company.com" />
+        <button type="submit" id="form__submit" class="form__submit">Subscribe to monthly newsletter</button>
+      </div>
+    </div>
+    <!-- Sign-up form end -->
+  </form>
+
+  <article id="success-msg" class="success-msg" data-display="hide">
+    <!-- Success message start -->
+
+    <img class="success-msg-icon" src="assets/images/icon-success.svg" alt="" aria-hidden="true" />
+    <h1 class="success-msg__title">Thanks for subscribing!</h1>
+
+    <p class="success-msg__para">A confirmation email has been sent to <strong id="success-msg__strong">ash@loremcompany.com</strong>.
+      Please open it and click the button inside to confirm your subscription.</p>
+
+    <button id="success-msg__button" class="success-msg__button">Dismiss message</button>
+  </article>
+  <!-- Success message end -->
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="https://github.com/Rodrigo479" target="_blank" rel="noopener noreferrer">Rodrigo</a>.
+  </footer>
+</body>
+
+</html>
