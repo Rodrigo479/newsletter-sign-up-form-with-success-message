@@ -135,7 +135,7 @@ h1,
     width: 100%;
     padding: var(--spacing-200) var(--spacing-300);
     margin-block-end: var(--spacing-300);
-    border: 1px solid black;
+    border: 1px solid var(--grey);
 }
 
 .form__text-input[data-error="true"] {
@@ -145,7 +145,7 @@ h1,
 }
 
 .form__text-input::placeholder {
-    color: black;
+    color: var(--grey);
 }
 
 .form__text-input[data-error="true"]::placeholder {
@@ -197,7 +197,7 @@ a:hover {
 }
 
 .form[data-display="show"] {
-    max-width: 375px;
+    max-width: 320px;
     width: 100%;
     grid-row: 2;
     background: white;
@@ -248,9 +248,9 @@ a:hover {
 .success-msg[data-display="show"] {
     grid-row: 2;
     flex-direction: column;
-    gap: 32px;
-    width: 375px;
-    max-width: 100%;
+    gap: 32px;    
+    max-width: 320px;
+    width: 100%;
     background: white;
     padding: 149px var(--spacing-300) var(--spacing-900);
 }
@@ -261,6 +261,12 @@ a:hover {
 
 .success-msg__para {
     margin-block-end: 263px;
+}
+
+@media screen and (min-width: 23.438rem) {
+    .form, .success-msg {
+        max-width: 375px;
+    }
 }
 
 @media screen and (min-width: 38rem) {
@@ -292,7 +298,7 @@ a:hover {
     }
 
     .success-msg[data-display="show"] {
-        width: 504px;
+        max-width: 504px;
         border-radius: 36px;
         padding: 60px var(--spacing-800);
     }
