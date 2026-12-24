@@ -215,7 +215,7 @@ a:hover {
 }
 
 .form__list {
-    list-style-image: url("assets/images/icon-list.svg");
+    list-style-image: url("./assets/images/icon-list.svg");
 }
 
 .form__list-item {
