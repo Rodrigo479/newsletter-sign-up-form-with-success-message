@@ -12,22 +12,22 @@
 
 :root {
     /* spacing */
-    --spacing-100: 8px;
-    --spacing-110: 9px;
-    --spacing-200: 16px;
-    --spacing-300: 24px;
-    --spacing-400: 32px;
-    --spacing-500: 40px;
-    --spacing-600: 48px;
-    --spacing-800: 64px;
-    --spacing-900: 72px;
-    --spacing-1300: 104px;
+    --spacing-100: 0.5rem;
+    --spacing-110: 0.5625rem;
+    --spacing-200: 1rem;
+    --spacing-300: 1.5rem;
+    --spacing-400: 2rem;
+    --spacing-500: 2.5rem;
+    --spacing-600: 3rem;
+    --spacing-800: 4rem;
+    --spacing-900: 4.5rem;
+    --spacing-1300: 6.5rem;
 
     /* font size */
-    --x-large: 56px;
-    --large: 40px;
-    --medium: 16px;
-    --small: 12px;
+    --x-large: 3.5rem;
+    --large: 2.5rem;
+    --medium: 1rem;
+    --small: 0.75rem;
 
     /* line height */
     --lh-medium: 100%;
@@ -85,7 +85,7 @@ h1,
 .form__email-label,
 .success-msg__button, 
 .success-msg__para {
-    letter-spacing: 0px;
+    letter-spacing: 0;
 }
 
 .form__para,
@@ -171,8 +171,8 @@ a:visited {
 
 a:hover {
     color: var(--blue-800);
-    text-shadow: 2px 0 var(--bright-orange), -2px 0 var(--bright-orange), 0 2px var(--bright-orange), 0 -2px var(--bright-orange),
-             1px 1px var(--intense-rose), -1px -1px var(--intense-rose), 1px -1px var(--intense-rose), -1px 1px var(--intense-rose);
+    text-shadow: 0.125rem 0 var(--bright-orange), -0.125rem 0 var(--bright-orange), 0 0.125rem var(--bright-orange), 0 -0.125rem var(--bright-orange),
+             0.0625rem 0.0625rem var(--intense-rose), -0.0625rem -0.0625rem var(--intense-rose), 0.0625rem -0.0625rem var(--intense-rose), -0.0625rem 0.0625rem var(--intense-rose);
 }
 
 .form__submit,
@@ -184,7 +184,7 @@ a:hover {
 .form__text-input,
 .form__submit,
 .success-msg__button {
-    border-radius: 8px;
+    border-radius: 0.5rem;
 }
 
 .form[data-display="show"], .success-msg[data-display="show"] {
@@ -197,7 +197,7 @@ a:hover {
 }
 
 .form[data-display="show"] {
-    max-width: 320px;
+    max-width: 20rem;
     width: 100%;
     grid-row: 2;
     background: white;
@@ -248,24 +248,24 @@ a:hover {
 .success-msg[data-display="show"] {
     grid-row: 2;
     flex-direction: column;
-    gap: 32px;    
-    max-width: 320px;
+    gap: 2rem;    
+    max-width: 20rem;
     width: 100%;
     background: white;
-    padding: 149px var(--spacing-300) var(--spacing-900);
+    padding: 9.3125rem var(--spacing-300) var(--spacing-900);
 }
 
 .success-msg-icon {
-    width: 64px;
+    width: 4rem;
 }
 
 .success-msg__para {
-    margin-block-end: 263px;
+    margin-block-end: 16.4375rem;
 }
 
-@media screen and (min-width: 23.438rem) {
-    .form, .success-msg {
-        max-width: 375px;
+@media screen and (min-width: 23.375rem) {
+    .form[data-display="show"], .success-msg[data-display="show"] {
+        max-width: 23.438rem;
     }
 }
 
@@ -273,7 +273,7 @@ a:hover {
     .form[data-display="show"] {
         max-width: 38rem;
         padding: var(--spacing-500) var(--spacing-200) 0;
-        border-radius: 36px;
+        border-radius: 2.25rem;
     }
 
     h1 {
@@ -298,9 +298,9 @@ a:hover {
     }
 
     .success-msg[data-display="show"] {
-        max-width: 504px;
-        border-radius: 36px;
-        padding: 60px var(--spacing-800);
+        max-width: 31.5rem;
+        border-radius: 2.25rem;
+        padding: 3.75rem var(--spacing-800);
     }
 
     .success-msg__title {
